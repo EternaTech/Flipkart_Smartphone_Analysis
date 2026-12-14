@@ -1,0 +1,14 @@
+# data (scraped from Flipkart, not shared)
+*.csv
+data/
+
+# Python and Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# system files
+.DS_Store
+Thumbs.db
