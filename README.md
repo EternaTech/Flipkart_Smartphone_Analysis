@@ -2,7 +2,7 @@
 
 Analysis of 627 smartphone listings (200 models) scraped from Flipkart: how phones are priced, how they are rated, and which features go with price. Built with Python (requests, BeautifulSoup, Pandas, Matplotlib, Seaborn).
 
-**Full report:** [reports/Flipkart_Smartphone_Analysis_Final.pdf](reports/Flipkart_Smartphone_Analysis.pdf)
+**Full report:** [reports/Flipkart_Smartphone_Analysis_Final.pdf]([reports/Flipkart_Smartphone_Analysis.pdf](https://github.com/EternaTech/Flipkart_Smartphone_Analysis/blob/main/Flipkart_Smartphone_Analysis.pdf))
 
 ## Key findings
 
